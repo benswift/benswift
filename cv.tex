@@ -12,12 +12,20 @@
 
 \usepackage{enumitem}
 
+\usepackage[bibstyle=authoryear,
+                      dashed=false
+                      url=false,
+                      doi=false]{biblatex}
+
+\addbibresource{my-papers.bib}
+
+
 \usepackage{fontspec}
 \defaultfontfeatures{Scale=MatchLowercase,Mapping=tex-text}
 \setromanfont{Linux Libertine O}
 \setsansfont{Linux Biolinum O}
 
-\titleformat{\section}{\Large\sffamily\bfseries\raggedright}{}{0em}{}[\titlerule]
+\titleformat{\section}{\large\sffamily\bfseries\raggedright}{}{0em}{}[\titlerule]
 
 \pagestyle{scrheadings}
 
@@ -45,7 +53,11 @@
 
 \textsc{\Huge\sffamily\so{Benjamin Swift}}
 
-\vskip 2cm
+\vskip 0.5cm
+
+\textsc{\Large\sffamily\so{Curriculum Vitae}}
+
+\vskip 1cm
 
 \end{center}
 
@@ -62,10 +74,10 @@
 \item[Public speaking] I have given presentations at conferences in
   Australia and the UK.  In 2011 I was invited to give a lecture at
   the National University of Singapore about my PhD research.  I also
-  regularly MC at church.
-\item[Software development] I have developed an iPhone app as part of my
-  PhD research.  I have skills in objective-C, the R statistical
-  programming language, lisp, ruby and python.
+  speak formally at church.
+\item[Software development] I have developed an iPhone application as
+  part of my PhD research.  I am familiar with objective-C, the R
+  statistical programming language, lisp, ruby and python.
 \item[Teamwork] I am the captain and manager of both my departmental
   soccer team and my club soccer team.
 \end{cvitems}
@@ -120,9 +132,13 @@ cyclist and soccer player.
   ANU Department of Computer Science\\
   henry.gardner@anu.edu.au\\
   6125 8181
-\item[Dr. Alistair Riddell]
-  ANU School of Art\\
-  alistair.riddell@anu.edu.au\\
-  6125 5642
+\item[Timothy Robertson]
+  tkrobertson@me.com\\
+  0402 833 170
 \end{cvitems}
+
+\nocite{*}
+
+\printbibliography[title=My Publications]
+
 \end{document}
