@@ -1,0 +1,8 @@
+.DS_Store
+BenSwiftResume.pdf
+
+cv.*
+!cv.tex
+
+resume.*
+!resume.tex
