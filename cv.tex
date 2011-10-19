@@ -1,0 +1,83 @@
+\documentclass[a4paper, oneside, final]{scrartcl}
+
+\usepackage{soul}
+\usepackage{scrpage2}
+\usepackage{titlesec}
+\usepackage{marvosym}
+
+\usepackage{enumitem}
+
+\usepackage{fontspec}
+\defaultfontfeatures{Scale=MatchLowercase,Mapping=tex-text}
+\setromanfont{Linux Libertine O}
+\setsansfont{Linux Biolinum O}
+
+\titleformat{\section}{\large\sffamily\bfseries\raggedright}{}{0em}{}[\titlerule]
+
+\pagestyle{scrheadings}
+
+% \renewcommand{\headfont}{\normalfont\rmfamily\scshape}
+
+% add the symbols for email and phone contact data
+\cofoot{\large\so{107/26 Oliver St, Lyneham ACT 2602, Australia}\\
+\so{ {\Large\Letter} ben.swift@anu.edu.au \ {\Large\Telefon} +61 412 884 034}}
+
+\newlist{cvlist}{description}{1}
+\setlist[cvlist]{%
+  font=\sffamily\bfseries,
+  align=left,
+  leftmargin=2.3cm,
+  labelwidth=*}
+
+\begin{document}
+\begin{center}
+
+\textsc{\Huge\sffamily\so{Benjamin Swift}}
+
+\vskip 2cm
+
+\end{center}
+
+\section{Education}
+
+\begin{cvlist}
+\item[2008--2011] PhD Candidate (Computer
+  Science), expected completion Dec. 2011\\\emph{Australian National University}, Canberra, \textsc{Australia}
+\item[2003--2007]  Bachelor of Science (Honours 1st Class, Mathematics
+  Major)\\\emph{Australian National University}, Canberra, \textsc{Australia}
+\item[2005]  Certificate IV of Music (Performance)\\\emph{Canberra
+    Institute of Technology}, Canberra, \textsc{Australia}
+\item[2002]  Year 12 Certificate (UAI 99.4, English, Physics, Double
+  Maths)\\\emph{Lake Tuggeranong College}, Canberra, \textsc{Australia}
+\end{cvlist}
+
+\section{Experience}
+
+\begin{cvlist}
+\item[2008--2011]  Tutor, \emph{Australian National University}\\
+  Teaching \& mentoring computer science honours students
+\item[2002--2007]  Receptionist, \emph{Tuggeranong Square Medical Practice}\\
+  General reception duties, money handling, patient liaisons
+% \item[1999--2002]  Murrumbidgee Country Club
+% Golf driving range duties including golf cart maintenance, driving range supervision, pro shop sales and general golf course duties.
+\end{cvlist}
+
+\section{Other Interests}
+
+I have a passion for music---my formal training is in jazz guitar, but
+I also play bass guitar and piano for leisure.  I am also a keen
+cyclist and soccer player.
+
+\section{References}
+
+\emph{Assoc. Prof. Henry Gardner}\\
+ANU Department of Computer Science\\
+henry.gardner@anu.edu.au\\
+6125 8181
+\bigskip\\
+\emph{Dr. Alistair Riddell}\\
+ANU School of Art\\
+alistair.riddell@anu.edu.au\\
+6125 5642\\
+
+\end{document}
