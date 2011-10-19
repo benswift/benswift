@@ -6,3 +6,5 @@ cv.*
 
 resume.*
 !resume.tex
+
+*-blx.bib
