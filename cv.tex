@@ -11,6 +11,7 @@
 \usepackage{marvosym}
 
 \usepackage{enumitem}
+\usepackage{multicol}
 
 \usepackage[bibstyle=authoryear,
                       dashed=false
@@ -127,14 +128,17 @@ cyclist and soccer player.
 
 \section{Referees}
 
+\vspace{-0.5cm} % not sure why this is needed - must be the multicol package
+
 \begin{cvitems}
+  \begin{multicols}{2}  
 \item[Assoc. Prof. Henry Gardner]
-  ANU Department of Computer Science\\
   henry.gardner@anu.edu.au\\
   6125 8181
 \item[Timothy Robertson]
   tkrobertson@me.com\\
   0402 833 170
+\end{multicols}
 \end{cvitems}
 
 \nocite{*}
