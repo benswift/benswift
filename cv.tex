@@ -13,20 +13,20 @@
 \usepackage{enumitem}
 \usepackage{multicol}
 
-\usepackage[bibstyle=authoryear,
-                      dashed=false,
-                      sorting=ydnt,
-                      url=false,
-                      doi=false]{biblatex}
+% \usepackage[bibstyle=authoryear,
+%                       dashed=false,
+%                       sorting=ydnt,
+%                       url=false,
+%                       doi=false]{biblatex}
 
-\addbibresource{my-papers.bib}
+% \addbibresource{my-papers.bib}
 
-
+\usepackage{libertineotf}
 \usepackage{fontspec}
 \defaultfontfeatures{Scale=MatchLowercase,Mapping=tex-text}
-\setromanfont{Linux Libertine O}
-\setsansfont{Linux Biolinum O}
-\setmonofont{Courier}
+% \setromanfont{Linux Libertine O}
+% \setsansfont{Linux Biolinum O}
+% \setmonofont{Courier}
 
 \titleformat{\section}{\Large\sffamily\bfseries\raggedright}{}{0em}{}[\titlerule]
 
@@ -102,34 +102,24 @@
 % \item data analysis (R, python, scheme, clojure, ruby)
 % \end{itemize}
 
-\section{Employment}
+% \section{Employment}
 
-\begin{cvlist}
-\item[2011--] Science communication copywriter, \emph{ANU Engineering
-    and Computer Science}\\
-  Duties: providing copy and editorial content for science outreach
-  projects.
-\item[2008--2011] Honours co-ordinator, \emph{ANU Research School of
-    Computer Science}\\
-  Duties: teaching \& mentoring computer science honours students.
-\item[2002--2007]  Medical receptionist, \emph{Tuggeranong Square Medical Practice}\\
-\item[1999--2002]  Driving range assistant, \emph{Murrumbidgee Country Club}
-\end{cvlist}
-
-\section{Volunteer Work}
-
-\begin{cvlist}
-\item[2011] Committee, \emph{OzCHI 2010: the Australasian
-    Conference on Computer-Human Interaction}
-\item[2010--] Treasurer, \emph{Australasian Computer Music Association}
-\item[2009--] Teacher, \emph{CSIRO Scientists in Schools Program}
-\end{cvlist}
+% \begin{cvlist}
+% \item[2011--] Science communication copywriter, \emph{ANU Engineering
+%     and Computer Science}\\
+%   Duties: providing copy and editorial content for science outreach
+%   projects.
+% \item[2008--2011] Honours co-ordinator, \emph{ANU Research School of
+%     Computer Science}\\
+%   Duties: teaching \& mentoring computer science honours students.
+% \item[2002--2007]  Medical receptionist, \emph{Tuggeranong Square Medical Practice}\\
+% \item[1999--2002]  Driving range assistant, \emph{Murrumbidgee Country Club}
+% \end{cvlist}
 
 \section{Education}
 
 \begin{cvlist}
-\item[2008--2012] Ph.D. candidate, expected
-  completion April 2012\\
+\item[2008--2012] Ph.D. candidate, thesis submitted June 2012\\
   \emph{ANU Research School of Computer Science}\\
   Research area: collaborative music-making with mobile phones,
   including iOS software development, qualitative focus group research
@@ -139,14 +129,41 @@
   \emph{Australian National University}
 \item[2005]  Certificate IV of Music (Performance)\\
   \emph{Canberra Institute of Technology}
-\item[2002] Year 12 Certificate (UAI 99.4, english, physics, double
-  maths)\\
+% \item[2002] Year 12 Certificate (UAI 99.4, english, physics, double
+%   maths)\\
   \emph{Lake Tuggeranong College, Canberra}
 \end{cvlist}
+
+\section{Publications}
+
+\begin{itemize}
+\item[] \textbf{B Swift} (2012). Becoming Sound: Affect and
+Assemblage in Improvisational Digital Music-Making. \emph{CHI '12:
+Proceedings of the International Conference on Human Factors in
+Computing Systems.}
+\item[] \textbf{B Swift} (2012). Chasing a Feeling: Experience in
+Computer Supported Jamming. \emph{Music and Human-Computer Interaction.
+Springer.}
+\item[] \textbf{B Swift, H Gardner, A Riddell} (2011). A Chasing After the Wind:
+Experience in Computer-supported Group Music Making. \emph{When Words
+Fail: What can Music Interaction tell us about HCI? Workshop at BCS
+HCI 2011.}
+\item[] \textbf{B Swift, H Gardner, A Riddell} (2010). Engagement Networks in Social
+Music-making. \emph{OZCHI '10: Proceedings of the 22nd Australasian
+conference on Computer-Human Interaction.}
+\item[] \textbf{B Swift, H Gardner, A Riddell} (2009). Distributed Performance in
+Live Coding. \emph{ACMC '09: Proceedings of the Australasian Computer Music
+Conference.}
+\item[] \textbf{B Swift, H Gardner, A Riddell} (2007). Mind-modulated music in the
+mind attention interface. \emph{OZCHI '07 Proceedings of the 19th
+Australasian conference on Computer-Human Interaction.}
+\end{itemize}
 
 \section{Awards}
 
 \begin{cvlist}
+\item[2012] Grand Prize winner, GovHack 2012
+\item[2012] ANU VC commendation for GovHack 2012 success
 \item[2011] ANU Dean's Award for science outreach
 \item[2011] ANU Excellence in Tutoring award nominee
 \item[2010] Best elevator pitch, InnovationACT Business Competition
@@ -154,7 +171,16 @@
 \item[2007--2009] Apple University Consortium scholarship 
 % \item[2007] ANU Department of Computer Science Honours Scholarship 
 \item[2003--2007] ANU Ph.B. Undergraduate scholarship
-\item[2002] ACT Healthcare Receptionist of the Year
+% \item[2002] ACT Healthcare Receptionist of the Year
+\end{cvlist}
+
+\section{Volunteer Work}
+
+\begin{cvlist}
+\item[2011] Committee, \emph{OzCHI 2011: the Australasian
+    Conference on Computer-Human Interaction}
+\item[2010--] Treasurer, \emph{Australasian Computer Music Association}
+\item[2009--] Teacher, \emph{CSIRO Scientists in Schools Program}
 \end{cvlist}
 
 \section{Hobbies}
@@ -164,45 +190,20 @@ I also play bass guitar and piano for leisure. I am also a keen
 cyclist and the captain and manager of both my departmental soccer
 team and my club soccer team.
 
-\section{Referees}
+% \section{Referees}
 
-\vspace{-0.5cm} % not sure why this is needed - must be the multicol package
+% \vspace{-0.5cm} % not sure why this is needed - must be the multicol package
 
-\begin{cvitems}
-  \begin{multicols}{2}  
-\item[Assoc. Prof. Henry Gardner]
-  \texttt{henry.gardner@anu.edu.au}\\
-  6125 8181
-\item[Timothy Robertson]
-  \texttt{Timothy.Robertson@regional.gov.au}\\
-  6274 7203
-\end{multicols}
-\end{cvitems}
-
-% \section{Publications}
-
-% \begin{itemize}
-% \item \textbf{B Swift} (2012, forthcoming). Becoming Sound: Affect and
-% Assemblage in Improvisational Digital Music-Making. \emph{CHI '12:
-% Proceedings of the International Conference on Human Factors in
-% Computing Systems.}
-% \item \textbf{B Swift} (2012, forthcoming). Chasing a Feeling: Experience in
-% Computer Supported Jamming. \emph{Music and Human-Computer Interaction.
-% Springer.}
-% % \item \textbf{B Swift, H Gardner, A Riddell} (2011). A Chasing After the Wind:
-% % Experience in Computer- supported Group Music Making. \emph{When Words
-% % Fail: What can Music Interaction tell us about HCI? Workshop at BCS
-% % HCI 2011.}
-% \item \textbf{B Swift, H Gardner, A Riddell} (2010). Engagement Networks in Social
-% Music-making. \emph{OZCHI '10: Proceedings of the 22nd Australasian
-% conference on Computer-Human Interaction.}
-% % \item \textbf{B Swift, H Gardner, A Riddell} (2009). Distributed Performance in
-% % Live Coding. \emph{ACMC '09: Proceedings of the Australasian Computer Music
-% % Conference.}
-% \item \textbf{B Swift, H Gardner, A Riddell} (2007). Mind-modulated music in the
-% mind attention interface. \emph{OZCHI '07 Proceedings of the 19th
-% Australasian conference on Computer-Human Interaction.}
-% \end{itemize}
+% \begin{cvitems}
+%   \begin{multicols}{2}  
+% \item[Assoc. Prof. Henry Gardner]
+%   \texttt{henry.gardner@anu.edu.au}\\
+%   6125 8181
+% \item[Timothy Robertson]
+%   \texttt{Timothy.Robertson@regional.gov.au}\\
+%   6274 7203
+% \end{multicols}
+% \end{cvitems}
 
 % \nocite{*}
 
