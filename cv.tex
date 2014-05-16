@@ -13,20 +13,18 @@
 \usepackage{enumitem}
 \usepackage{multicol}
 
-% \usepackage[bibstyle=authoryear,
-%                       dashed=false,
-%                       sorting=ydnt,
-%                       url=false,
-%                       doi=false]{biblatex}
+\usepackage[%
+backend=biber,
+bibstyle=authoryear,
+dashed=false,
+sorting=ydnt,
+url=false,
+doi=false]{biblatex}
 
-% \addbibresource{my-papers.bib}
+\addbibresource{ben-papers.bib}
 
-\usepackage{libertineotf}
-\usepackage{fontspec}
-\defaultfontfeatures{Scale=MatchLowercase,Mapping=tex-text}
-% \setromanfont{Linux Libertine O}
-% \setsansfont{Linux Biolinum O}
-% \setmonofont{Courier}
+\usepackage{Alegreya}
+\usepackage{AlegreyaSans}
 
 \titleformat{\section}{\Large\sffamily\bfseries\raggedright}{}{0em}{}[\titlerule]
 
@@ -56,11 +54,11 @@
 \begin{document}
 \begin{center}
 
-\textsc{\Huge\sffamily\so{Benjamin Swift}}
+\textsc{\Huge\sffamily{Benjamin Swift}}
 
 \vskip 0.5cm
 
-\textsc{\Large\sffamily\so{Curriculum Vitae}}
+\textsc{\Large\sffamily{Curriculum Vitae}}
 
 \vskip 1cm
 
@@ -102,19 +100,12 @@
 % \item data analysis (R, python, scheme, clojure, ruby)
 % \end{itemize}
 
-% \section{Employment}
+\section{Employment}
 
-% \begin{cvlist}
-% \item[2011--] Science communication copywriter, \emph{ANU Engineering
-%     and Computer Science}\\
-%   Duties: providing copy and editorial content for science outreach
-%   projects.
-% \item[2008--2011] Honours co-ordinator, \emph{ANU Research School of
-%     Computer Science}\\
-%   Duties: teaching \& mentoring computer science honours students.
-% \item[2002--2007]  Medical receptionist, \emph{Tuggeranong Square Medical Practice}\\
-% \item[1999--2002]  Driving range assistant, \emph{Murrumbidgee Country Club}
-% \end{cvlist}
+\begin{cvlist}
+\item[2012--2014] Postdoctoral Researcher, \emph{ANU Research School
+    of Computer Science}
+\end{cvlist}
 
 \section{Education}
 
@@ -137,27 +128,56 @@
 \section{Publications}
 
 \begin{itemize}
-\item[] \textbf{B Swift} (2012). Becoming Sound: Affect and
-Assemblage in Improvisational Digital Music-Making. \emph{CHI '12:
-Proceedings of the International Conference on Human Factors in
-Computing Systems.}
-\item[] \textbf{B Swift} (2012). Chasing a Feeling: Experience in
-Computer Supported Jamming. \emph{Music and Human-Computer Interaction.
-Springer.}
-\item[] \textbf{B Swift, H Gardner, A Riddell} (2011). A Chasing After the Wind:
-Experience in Computer-supported Group Music Making. \emph{When Words
-Fail: What can Music Interaction tell us about HCI? Workshop at BCS
-HCI 2011.}
-\item[] \textbf{B Swift, H Gardner, A Riddell} (2010). Engagement Networks in Social
-Music-making. \emph{OZCHI '10: Proceedings of the 22nd Australasian
-conference on Computer-Human Interaction.}
-\item[] \textbf{B Swift, H Gardner, A Riddell} (2009). Distributed Performance in
-Live Coding. \emph{ACMC '09: Proceedings of the Australasian Computer Music
-Conference.}
-\item[] \textbf{B Swift, H Gardner, A Riddell} (2007). Mind-modulated music in the
-mind attention interface. \emph{OZCHI '07 Proceedings of the 19th
-Australasian conference on Computer-Human Interaction.}
+  \item \fullcite{sis-site}
+  \item \fullcite{acmc-2014-site}
+  \item \fullcite{vlhcc-2014-site}
+  \item \fullcite{extempore-github}
+  \item \fullcite{vlhcc-talk-2013}
+  \item \fullcite{Swift:2009vg}
+  \item \fullcite{Swift:2011wk}
+  \item \fullcite{Swift2011a}
+  \item \fullcite{Swift:2012tc}
+  \item \fullcite{BenSwift:2007iu}
+  \item \fullcite{Martin:2014tc}
+  \item \fullcite{Swift:2014tya}
+  \item \fullcite{nus-performance-2010}
+  \item \fullcite{acmc-performance-2009}
+  \item \fullcite{bme-2010}
+  \item \fullcite{you-are-here-2014}
+  \item \fullcite{art-not-apart-2014}
+  \item \fullcite{transmissions-in-sound-2008}
+  \item \fullcite{theremin-75-2013}
+  \item \fullcite{mume-2013}
+  \item \fullcite{Sorensen:2014vn}
+  \item \fullcite{Duan:2014cx}
+  \item \fullcite{Swift:2012uf}
+  \item \fullcite{Swift:2013ua}
+  \item \fullcite{Swift:2010ud}
+  \item \fullcite{extempore-docs}
 \end{itemize}
+
+% \begin{itemize}
+% \item[] \textbf{B Swift} (2012). Becoming Sound: Affect and
+% Assemblage in Improvisational Digital Music-Making. \emph{CHI '12:
+% Proceedings of the International Conference on Human Factors in
+% Computing Systems.}
+% \item[] \textbf{B Swift} (2012). Chasing a Feeling: Experience in
+% Computer Supported Jamming. \emph{Music and Human-Computer Interaction.
+% Springer.}
+% \item[] \textbf{B Swift, H Gardner, A Riddell} (2011). A Chasing After the Wind:
+% Experience in Computer-supported Group Music Making. \emph{When Words
+% Fail: What can Music Interaction tell us about HCI? Workshop at BCS
+% HCI 2011.}
+% \item[] \textbf{B Swift, H Gardner, A Riddell} (2010). Engagement Networks in Social
+% Music-making. \emph{OZCHI '10: Proceedings of the 22nd Australasian
+% conference on Computer-Human Interaction.}
+% \item[] \textbf{B Swift, H Gardner, A Riddell} (2009). Distributed Performance in
+% Live Coding. \emph{ACMC '09: Proceedings of the Australasian Computer Music
+% Conference.}
+% \item[] \textbf{B Swift, H Gardner, A Riddell} (2007). Mind-modulated music in the
+% mind attention interface. \emph{OZCHI '07 Proceedings of the 19th
+% Australasian conference on Computer-Human Interaction.}
+% \end{itemize}
 
 \section{Awards}
 
