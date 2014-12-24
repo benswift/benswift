@@ -17,6 +17,7 @@
 backend=biber,
 bibstyle=authoryear,
 dashed=false,
+maxcitenames=10,
 sorting=ydnt,
 url=false,
 doi=false]{biblatex}
@@ -35,8 +36,8 @@ doi=false]{biblatex}
 \chead{} % to remove header from 2nd page
 
 % add the symbols for email and phone contact data
-\cofoot{\large\so{107/26 Oliver St, Lyneham ACT 2602, Australia}\\
-\so{ {\Large\Letter} benjamin.j.swift@gmail.com \ {\Large\Telefon} +61 412 884 034}}
+\cofoot{http://benswift.me \hskip 1cm  {\Large\Letter}
+  benjamin.j.swift@gmail.com \hskip 1cm {\Large\Telefon} +61 412 884 034}
 
 \newlist{cvlist}{description}{1}
 \setlist[cvlist]{%
@@ -64,47 +65,38 @@ doi=false]{biblatex}
 
 \end{center}
 
-\section{Skills}
+\section{Skills \& Research Interests}
 
-\subsection*{Writing} 
-\begin{itemize}
-\item Casual employment as a science communication copywriter for the
-  ANU, including work on a 2011 National Science Week project with
-  Professor Tim Flannery.
-\item Author of six international conference papers and one invited book
-  chapter.
-\end{itemize}
-\subsection*{Public speaking}
-\begin{itemize}
-\item Invited to speak on my research at conferences in Australia, the
-  UK, US and Asia.
-\item Winner, `60 second elevator pitch' shootout, 2010 InnovationACT
-  business competition
-\end{itemize}
-\subsection*{Leadership}
-\begin{itemize}
-\item Organising committee, 2011 Australasian
-  Conference on Computer-Human Interaction.
-\item Honours student co-ordinator, ANU Research School of Computer
-  Science (2009--2011).
-\item Captain, ANU Computer Science soccer team (2010--2011).
-\end{itemize}
-% \subsection*{Data analysis \& modelling} 
-% \begin{itemize}
-% \item Statistical analysis, machine learning, data mining and pattern
-%   recognition.
-% \end{itemize}
-% \subsection*{Software}
-% \begin{itemize}
-% \item iPhone application development (C, objective-C)
-% \item data analysis (R, python, scheme, clojure, ruby)
-% \end{itemize}
+My primary research area is human-computer interaction, particularly
+in computer music \& creativity. I have strong quantitative analytical
+skills, and am interested in the \emph{appropriate} application of
+machine learning techniques in complex, human-centred domains. I also
+have extensive experience in qualitative research methods such as
+semi-structured interviews. I have an interest in continental
+philosophy and critical theory, especially the work of Giles Deleuze
+and Manuel De Landa.
+
+I am an internationally-recognised livecoding artist, and was the
+anchor speaker at the special ``Live Programming'' mini-conference at
+VL/HCC~2013: the 2013 IEEE Symposium on Visual Languages and
+Human-Centric Computing (see \emph{Invited presentations and talks}).
+
+I have strong programming skills, including Lisp/Scheme/Clojure,
+C/C++, R, Ruby, LaTeX and Python. Examples of my programming work can
+be found at my GitHub profile \\(\url{https://github.com/benswift}).
+
+I have made significant open-source code contributions to the
+international research and livecoding communities through my work on
+Extempore: the state-of-the-art in livecoding languages
+(\url{https://github.com/digego/extempore}).
 
 \section{Employment}
 
 \begin{cvlist}
-\item[2012--2014] Postdoctoral Researcher, \emph{ANU Research School
+\item[2013--2015] Postdoctoral Research Fellow (Level B), \emph{ANU Research School
     of Computer Science}
+\item[2012] Postdoctoral Research Fellow (Level B), \emph{QUT
+    Institute for Future Environments}
 \end{cvlist}
 
 \section{Education}
@@ -122,59 +114,92 @@ doi=false]{biblatex}
   \emph{Canberra Institute of Technology}
 % \item[2002] Year 12 Certificate (UAI 99.4, english, physics, double
 %   maths)\\
-  \emph{Lake Tuggeranong College, Canberra}
+  % \emph{Lake Tuggeranong College, Canberra}
 \end{cvlist}
 
 \section{Publications}
 
+\subsection*{Scholarly book chapters}
+
 \begin{itemize}
-  \item \fullcite{sis-site}
-  \item \fullcite{acmc-2014-site}
-  \item \fullcite{vlhcc-2014-site}
-  \item \fullcite{extempore-github}
-  \item \fullcite{vlhcc-talk-2013}
-  \item \fullcite{Swift:2009vg}
-  \item \fullcite{Swift:2011wk}
-  \item \fullcite{Swift2011a}
-  \item \fullcite{Swift:2012tc}
-  \item \fullcite{BenSwift:2007iu}
-  \item \fullcite{Martin:2014tc}
-  \item \fullcite{Swift:2014tya}
-  \item \fullcite{nus-performance-2010}
-  \item \fullcite{acmc-performance-2009}
-  \item \fullcite{bme-2010}
-  \item \fullcite{you-are-here-2014}
-  \item \fullcite{art-not-apart-2014}
-  \item \fullcite{transmissions-in-sound-2008}
-  \item \fullcite{theremin-75-2013}
-  \item \fullcite{mume-2013}
-  \item \fullcite{Sorensen:2014vn}
-  \item \fullcite{Duan:2014cx}
-  \item \fullcite{Swift:2012uf}
-  \item \fullcite{Swift:2013ua}
-  \item \fullcite{Swift:2010ud}
-  \item \fullcite{extempore-docs}
+\item \fullcite{Swift:2012uf}
+\end{itemize}
+% \subsection*{edited books}
+
+\subsection*{Refereed journal articles}
+
+\begin{itemize}
+\item \fullcite{Sorensen:2014vn} (2012 Impact Factor: 1.25)
+\item \fullcite{Swift:2011wk} (peer-reviewed livecoding performance
+  on CMJ special issue DVD)
+\item \fullcite{Duan:2014cx} (2012 Impact Factor: 1.393)
+\end{itemize}
+
+\subsection*{Conference submissions}
+
+\subsubsection*{In Proceedings}
+
+\begin{itemize}
+\item \fullcite{Swift:2014tya}
+\item \fullcite{Martin:2014tc}
+\item \fullcite{Swift:2012tc}
+% \item \fullcite{BenSwift:2007iu}
+\item \fullcite{Swift:2010ud}
+\item \fullcite{Swift:2009vg}
+\end{itemize}
+
+\subsubsection*{Peer-reviewed workshop papers}
+
+\begin{itemize}
+\item \fullcite{Swift:2013ua}
+\item \fullcite{Swift2011a}
+\end{itemize}
+
+\subsubsection*{Invited presentations and talks}
+
+\begin{itemize}
+% \item \fullcite{groupx-talk-2014}
+\item \fullcite{vlhcc-talk-2013}
+\item \fullcite{nus-performance-2010}
+\end{itemize}
+
+\subsection*{Other}
+
+I have been formally invited to perform at several local and
+international arts festivals:
+
+% TODO: get formal invitation letters from ANA and YAH (how do I include
+% these?)
+
+\begin{itemize}
+\item \fullcite{you-are-here-2014}
+\item \fullcite{art-not-apart-2014}
+\item \fullcite{theremin-75-2013}
+\item \fullcite{mume-2013}
+\item \fullcite{bme-2010}
+\item \fullcite{acmc-performance-2009}
+\item \fullcite{transmissions-in-sound-2008}
 \end{itemize}
 
 % \begin{itemize}
-% \item[] \textbf{B Swift} (2012). Becoming Sound: Affect and
+% \item \textbf{B Swift} (2012). Becoming Sound: Affect and
 % Assemblage in Improvisational Digital Music-Making. \emph{CHI '12:
 % Proceedings of the International Conference on Human Factors in
 % Computing Systems.}
-% \item[] \textbf{B Swift} (2012). Chasing a Feeling: Experience in
+% \item \textbf{B Swift} (2012). Chasing a Feeling: Experience in
 % Computer Supported Jamming. \emph{Music and Human-Computer Interaction.
 % Springer.}
-% \item[] \textbf{B Swift, H Gardner, A Riddell} (2011). A Chasing After the Wind:
+% \item \textbf{B Swift, H Gardner, A Riddell} (2011). A Chasing After the Wind:
 % Experience in Computer-supported Group Music Making. \emph{When Words
 % Fail: What can Music Interaction tell us about HCI? Workshop at BCS
 % HCI 2011.}
-% \item[] \textbf{B Swift, H Gardner, A Riddell} (2010). Engagement Networks in Social
+% \item \textbf{B Swift, H Gardner, A Riddell} (2010). Engagement Networks in Social
 % Music-making. \emph{OZCHI '10: Proceedings of the 22nd Australasian
 % conference on Computer-Human Interaction.}
-% \item[] \textbf{B Swift, H Gardner, A Riddell} (2009). Distributed Performance in
+% \item \textbf{B Swift, H Gardner, A Riddell} (2009). Distributed Performance in
 % Live Coding. \emph{ACMC '09: Proceedings of the Australasian Computer Music
 % Conference.}
-% \item[] \textbf{B Swift, H Gardner, A Riddell} (2007). Mind-modulated music in the
+% \item \textbf{B Swift, H Gardner, A Riddell} (2007). Mind-modulated music in the
 % mind attention interface. \emph{OZCHI '07 Proceedings of the 19th
 % Australasian conference on Computer-Human Interaction.}
 % \end{itemize}
