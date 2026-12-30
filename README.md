@@ -12,8 +12,8 @@ a "computer scientist".
 
 ## Projects
 
-- [LLMs Unplugged](https://github.com/ANUcybernetics/llms-unplugged): build a
-  language model with pen, paper and dice
+- [LLMs Unplugged](https://github.com/unplugged-fellowship/llms-unplugged):
+  build a language model with pen, paper and dice
 - [Perceptron Apparatus](https://github.com/ANUcybernetics/perceptron-apparatus):
   a 1.2-metre wooden device for doing neural network calculations by hand
 - [PANIC!](https://github.com/ANUcybernetics/panic): an installation where
